@@ -1,4 +1,4 @@
-### Hi, i'm Marcelo Henrique <img align="right" height="250" width="400" alt="dev-vibe" src="https://github.com/user-attachments/assets/23c879cf-ab90-438b-b899-014924ebc83c">
+### Hi, i'm Marcelo Henrique
 👋 Welcome! 
 - Currently studying BTI at UFERSA (Federal Rural University of Semi-Árido)
 - Main programming languages: python / C / Java                                              
